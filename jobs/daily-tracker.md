@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-11-28T10:42:49+00:00
+Last checked: 2026-11-28T20:26:09+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-11-28T20:26:09+00:00 | [Software Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
 | 2026-11-28T10:42:49+00:00 | [C Developer Intern (remote work)](<https://himalayas.app/companies/tuxcare-inc/jobs/c-developer-intern-remote-work?utm_source=api>) | TuxCare Inc. | Georgia | Internship / early-career software | Himalayas |
 | 2026-11-27T21:31:01+00:00 | [Principal Engineer, Network Security](<https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security>) | Vultr | Remote | Rust-related | We Work Remotely |
 | 2026-11-27T21:31:01+00:00 | [Principal Engineer, Network Software (Traffic & Modeling)](<https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling>) | Vultr | Remote | Rust-related | We Work Remotely |
@@ -107,6 +108,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-17T10:56:26+00:00 | [Senior Smart Contract Engineer — Ihsan Gold Token](<https://cryptojobslist.com/jobs/founding-payments-engineer-backend-remote-at-ihsan-pay-1>) | Ihsan Pay | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-28T08:49:15+00:00 | [Senior Smart Contract Engineer](<https://cryptojobslist.com/jobs/senior-smart-contract-engineer-united-states-at-coinlist>) | CoinList | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-11T19:46:44+00:00 | [Senior Security Researcher](<https://cryptojobslist.com/jobs/senior-security-researcher-tel-aviv-israel-at-chainalysis>) | Chainalysis | Remote | Rust-related | Crypto Jobs List |
+| 2026-11-28T20:26:09+00:00 | [Senior Rust Engineer](<https://cryptojobslist.com/jobs/senior-rust-engineer-emea-at-polygon-labs>) | Polygon Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-23T17:20:44+00:00 | [Senior Full-Stack Software Engineer](<https://cryptojobslist.com/jobs/senior-full-stack-software-engineer-new-york-at-fin>) | Fin | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Senior Full Stack Engineer, Growth & Experimentation – Krak](<https://cryptojobslist.com/jobs/senior-full-stack-engineer-growth-brazil-uruguay-peru-colombia-mexico-at-kraken>) | kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-18T10:28:05+00:00 | [Senior Database Administrator - Core Infrastructure](<https://cryptojobslist.com/jobs/senior-database-administrator-core-european-union-united-arab-emirates-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
