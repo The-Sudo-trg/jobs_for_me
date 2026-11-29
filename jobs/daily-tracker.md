@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-11-28T20:26:09+00:00
+Last checked: 2026-11-29T10:47:24+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,8 +8,11 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-11-29T10:47:24+00:00 | [Solutions Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
+| 2026-11-29T10:47:24+00:00 | [Principal Blockchain, Payments, Gambling & Exchange Architect Rust](<https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust>) | Travoom | Remote | Rust-related | We Work Remotely |
 | 2026-11-28T20:26:09+00:00 | [Software Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
 | 2026-11-28T10:42:49+00:00 | [C Developer Intern (remote work)](<https://himalayas.app/companies/tuxcare-inc/jobs/c-developer-intern-remote-work?utm_source=api>) | TuxCare Inc. | Georgia | Internship / early-career software | Himalayas |
+| 2026-11-29T10:47:24+00:00 | [Principal AI translation architect 200 languages Rust](<https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249>) | Travoom | Remote | Rust-related | Remote OK |
 | 2026-11-27T21:31:01+00:00 | [Principal Engineer, Network Security](<https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security>) | Vultr | Remote | Rust-related | We Work Remotely |
 | 2026-11-27T21:31:01+00:00 | [Principal Engineer, Network Software (Traffic & Modeling)](<https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling>) | Vultr | Remote | Rust-related | We Work Remotely |
 | 2026-11-26T11:15:25+00:00 | [Junior Cloud Operations Engineer (all genders) CH](<https://www.arbeitnow.ch/jobs/companies/bsi-software/remote-junior-cloud-operations-engineer-all-genders-ch-baar-288099>) | BSI Software | Homeoffice | Internship / early-career software | Arbeitnow |
@@ -94,6 +97,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-10T10:12:23+00:00 | [Software Engineer II - React Native - Krak](<https://cryptojobslist.com/jobs/software-engineer-ii-react-native-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Software Engineer - Rust - Payward Services](<https://cryptojobslist.com/jobs/software-engineer-rust-payward-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-11T09:41:38+00:00 | [Software Engineer - Database - Bitnomial](<https://cryptojobslist.com/jobs/software-engineer-database-bitnomial-united-states-brazil-united-arab-peru-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
+| 2026-11-29T10:47:24+00:00 | [Software Development Intern - Waterloo University - Web3 Core](<https://cryptojobslist.com/jobs/software-development-intern-waterloo-canada-at-brave>) | Brave | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Smart Contract Engineer (Solidity, EVM)](<https://cryptojobslist.com/jobs/smart-contract-engineer-solidity-evm-remote-at-saifuro-1>) | saifuro | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Smart Contract Engineer (Rust, Solana)](<https://cryptojobslist.com/jobs/smart-contract-engineer-rust-solana-remote-at-saifuro>) | saifuro | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-03T09:49:02+00:00 | [Smart Contract Engineer](<https://cryptojobslist.com/jobs/smart-contract-engineer-new-york-united-states-at-paxos-labs>) | Paxos Labs | Remote | Rust-related | Crypto Jobs List |
