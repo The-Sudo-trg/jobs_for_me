@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-11-29T20:46:32+00:00
+Last checked: 2026-11-30T12:00:04+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -9,6 +9,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
 | 2026-11-29T10:47:24+00:00 | [Solutions Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
+| 2026-11-30T12:00:04+00:00 | [Principal Backend Architect â Rust & Distributed Systems](<https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338>) | Travoom | Remote | Rust-related | Remote OK |
 | 2026-11-29T10:47:24+00:00 | [Principal Blockchain, Payments, Gambling & Exchange Architect Rust](<https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust>) | Travoom | Remote | Rust-related | We Work Remotely |
 | 2026-11-28T20:26:09+00:00 | [Software Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
 | 2026-11-28T10:42:49+00:00 | [C Developer Intern (remote work)](<https://himalayas.app/companies/tuxcare-inc/jobs/c-developer-intern-remote-work?utm_source=api>) | TuxCare Inc. | Georgia | Internship / early-career software | Himalayas |
@@ -106,6 +107,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-22T10:02:49+00:00 | [Senior Solutions Architect, Tokenisation](<https://cryptojobslist.com/jobs/senior-solutions-architect-tokenisation-united-states-united-kingdom-brazil-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-01T09:29:22+00:00 | [Senior Software Engineer, Platform Infrastructure](<https://cryptojobslist.com/jobs/senior-software-engineer-platform-palo-alto-california-at-aptos>) | Aptos | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-13T09:49:58+00:00 | [Senior Software Engineer, Payments](<https://cryptojobslist.com/jobs/senior-software-engineer-payments-united-states-at-dakota>) | Dakota | Remote | Rust-related | Crypto Jobs List |
+| 2026-11-30T12:00:04+00:00 | [Senior Software Engineer, Core](<https://cryptojobslist.com/jobs/senior-software-engineer-core-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-10T10:12:23+00:00 | [Senior Software Engineer, C++](<https://cryptojobslist.com/jobs/senior-software-engineer-c-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [Senior Software Engineer - Rust - Backend - Pro](<https://cryptojobslist.com/jobs/senior-software-engineer-rust-pro-romania-brazil-peru-sweden-colombia-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-25T07:43:37+00:00 | [Senior Software Engineer - Full-stack - Growth Product](<https://cryptojobslist.com/jobs/senior-software-engineer-full-stack-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
