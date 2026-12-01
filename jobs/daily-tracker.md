@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-11-30T12:00:04+00:00
+Last checked: 2026-12-01T02:51:13+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-01T02:51:13+00:00 | [Staff Software Development Engineer - Windows Endpoint](<https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint>) | BeyondTrust | Remote | Rust-related | We Work Remotely |
 | 2026-11-29T10:47:24+00:00 | [Solutions Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
 | 2026-11-30T12:00:04+00:00 | [Principal Backend Architect â Rust & Distributed Systems](<https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338>) | Travoom | Remote | Rust-related | Remote OK |
 | 2026-11-29T10:47:24+00:00 | [Principal Blockchain, Payments, Gambling & Exchange Architect Rust](<https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust>) | Travoom | Remote | Rust-related | We Work Remotely |
@@ -105,6 +106,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-17T10:56:26+00:00 | [Smart Contract Auditor — Rust](<https://cryptojobslist.com/jobs/smart-contract-auditor-rust-remote-at-sigintzero>) | SigIntZero | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-17T10:56:26+00:00 | [Site Reliability Engineer](<https://cryptojobslist.com/jobs/site-reliability-engineer-at-anagram>) | Anagram | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-22T10:02:49+00:00 | [Senior Solutions Architect, Tokenisation](<https://cryptojobslist.com/jobs/senior-solutions-architect-tokenisation-united-states-united-kingdom-brazil-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-01T02:51:13+00:00 | [Senior Software Engineer, Trading Infrastructure](<https://cryptojobslist.com/jobs/senior-software-engineer-trading-palo-alto-california-new-york-city-at-aptos>) | Aptos | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-01T09:29:22+00:00 | [Senior Software Engineer, Platform Infrastructure](<https://cryptojobslist.com/jobs/senior-software-engineer-platform-palo-alto-california-at-aptos>) | Aptos | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-13T09:49:58+00:00 | [Senior Software Engineer, Payments](<https://cryptojobslist.com/jobs/senior-software-engineer-payments-united-states-at-dakota>) | Dakota | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-30T12:00:04+00:00 | [Senior Software Engineer, Core](<https://cryptojobslist.com/jobs/senior-software-engineer-core-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
