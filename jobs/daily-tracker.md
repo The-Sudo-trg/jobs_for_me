@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-01T02:51:13+00:00
+Last checked: 2026-12-02T11:04:28+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-02T11:04:28+00:00 | [Junior Appian Integration Developer (Remote Opportunity)](<https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity>) | VetsEZ | Remote | Internship / early-career software | We Work Remotely |
 | 2026-12-01T02:51:13+00:00 | [Staff Software Development Engineer - Windows Endpoint](<https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint>) | BeyondTrust | Remote | Rust-related | We Work Remotely |
 | 2026-11-29T10:47:24+00:00 | [Solutions Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
 | 2026-11-30T12:00:04+00:00 | [Principal Backend Architect â Rust & Distributed Systems](<https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338>) | Travoom | Remote | Rust-related | Remote OK |
@@ -140,8 +141,10 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-02T09:46:08+00:00 | [Fullstack Engineer - Payward Services - Custody](<https://cryptojobslist.com/jobs/fullstack-engineer-payward-services-romania-brazil-peru-sweden-colombia-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [Full Stack Engineer - Growth & Experimentation – Krak](<https://cryptojobslist.com/jobs/full-stack-engineer-growth-krak-brazil-uruguay-peru-colombia-mexico-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-geneva-zurich-at-blockstream>) | blockstream | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-02T11:04:28+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-new-york-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-02T21:51:04+00:00 | [Engineering Manager - Frontend - Consumer](<https://cryptojobslist.com/jobs/engineering-manager-frontend-poland-uruguay-sweden-latvia-cyprus-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-21T10:01:24+00:00 | [Distributed Systems Engineer](<https://cryptojobslist.com/jobs/distributed-systems-engineer-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-02T11:04:28+00:00 | [Developer Experience Engineer](<https://cryptojobslist.com/jobs/developer-experience-engineer-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-16T09:59:37+00:00 | [DeFi Algorithmic Trader](<https://cryptojobslist.com/jobs/defi-algorithmic-trader-london-new-york-singapore-at-wintermute>) | Wintermute | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-27T21:31:01+00:00 | [Core Protocol Engineer](<https://cryptojobslist.com/jobs/core-protocol-engineer-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-26T18:46:33+00:00 | [Compliance Engineer Intern](<https://cryptojobslist.com/jobs/compliance-engineer-intern-europe-asia-at-certik>) | CertiK | Remote | Internship / early-career software | Crypto Jobs List |
@@ -152,6 +155,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-16T09:59:37+00:00 | [Backend Software Engineer](<https://cryptojobslist.com/jobs/backend-software-engineer-bucharest-romania-at-alchemy>) | Alchemy | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-27T18:08:43+00:00 | [Backend Engineer (Contract - LATAM)](<https://cryptojobslist.com/jobs/backend-engineer-contract-latam-remote-at-nexus>) | Nexus | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Backend Engineer (Blockchain Infrastructure)](<https://cryptojobslist.com/jobs/backend-engineer-blockchain-remote-at-saifuro>) | saifuro | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-02T11:04:28+00:00 | [Backend Engineer](<https://cryptojobslist.com/jobs/backend-engineer-rain-remote>) | Rain | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-29T18:35:22+00:00 | [Associate, Blockchain Security Engineer](<https://cryptojobslist.com/jobs/associate-blockchain-security-engineer-india-at-galaxy>) | Galaxy | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-26T11:15:25+00:00 | [2027 Site Reliability Engineer Intern-Afton, Texas](<https://cryptojobslist.com/jobs/2027-site-reliability-engineer-texas-afton-texas-at-galaxy>) | Galaxy | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-17T10:56:26+00:00 | [2027 Environmental Health & Safety Engineer Intern-Afton Texas](<https://cryptojobslist.com/jobs/2027-environmental-health-safety-texas-afton-texas-at-galaxy>) | Galaxy | Remote | Internship / early-career software | Crypto Jobs List |
