@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-03T15:12:37+00:00
+Last checked: 2026-12-04T13:42:55+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,9 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-04T13:42:55+00:00 | [Senior .NET Developer](<https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer>) | Lemon.io | Remote | Rust-related | We Work Remotely |
+| 2026-12-04T13:42:55+00:00 | [Senior Software Engineer - Data Warehousing & Transformation Ecosystem](<https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem>) | ClickHouse | Remote | Rust-related | We Work Remotely |
+| 2026-12-04T13:42:55+00:00 | [Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS](<https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037>) | IndieKidz GmbH | Berlin | Internship / early-career software | Arbeitnow |
 | 2026-12-02T11:04:28+00:00 | [Junior Appian Integration Developer (Remote Opportunity)](<https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity>) | VetsEZ | Remote | Internship / early-career software | We Work Remotely |
 | 2026-12-01T02:51:13+00:00 | [Staff Software Development Engineer - Windows Endpoint](<https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint>) | BeyondTrust | Remote | Rust-related | We Work Remotely |
 | 2026-11-29T10:47:24+00:00 | [Solutions Engineer Intern 2027 (USA)](<https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa>) | Pinterest | Remote | Internship / early-career software | We Work Remotely |
@@ -88,6 +91,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-10-22T12:40:07+00:00 | [Senior Software Engineer, Card Authorization](<https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-card-authorization>) | Lithic | Remote | Rust-related | We Work Remotely |
 | 2026-10-22T12:41:13+00:00 | [Staff Software Engineer, C++/Rust](<https://cryptojobslist.com/jobs/staff-software-engineer-c-rust-remote-at-stellar-development-foundation-1>) | stellar development foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-19T10:35:15+00:00 | [Staff Software Engineer, C++/Rust](<https://cryptojobslist.com/jobs/staff-software-engineer-c-rust-remote-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-04T13:42:55+00:00 | [Staff Software Engineer](<https://cryptojobslist.com/jobs/staff-software-engineer-remote-israel-at-coinbase>) | Coinbase | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-28T18:25:28+00:00 | [Staff Site Reliability Engineer - Dev Platform](<https://cryptojobslist.com/jobs/staff-site-reliability-engineer-dev-brazil-peru-colombia-argentina-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T09:37:04+00:00 | [Staff Security Architect](<https://cryptojobslist.com/jobs/staff-security-architect-london-united-kingdom-brazil-united-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Staff Security Architect](<https://cryptojobslist.com/jobs/staff-security-architect-united-states-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
