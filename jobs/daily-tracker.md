@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-05T10:59:32+00:00
+Last checked: 2026-12-05T20:45:58+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,8 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-05T20:45:58+00:00 | [Information Technology Development Program - Internship](<https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship?utm_source=api>) | Lifelancer | United States | Internship / early-career software | Himalayas |
+| 2026-12-05T20:45:58+00:00 | [Senior Rust Developer](<https://jobicy.com/jobs/167581-senior-rust-developer-2>) | Workato | Germany | Rust-related | Jobicy |
 | 2026-12-05T10:59:32+00:00 | [Backend Engineer, Source Code: Repository Services (Ruby)](<https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | GitLab | Remote | Rust-related | We Work Remotely |
 | 2026-12-04T13:42:55+00:00 | [Senior .NET Developer](<https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer>) | Lemon.io | Remote | Rust-related | We Work Remotely |
 | 2026-12-05T10:59:32+00:00 | [Senior .NET Developer](<https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Lemon.io | Remote | Rust-related | We Work Remotely |
@@ -154,6 +156,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-02T21:51:04+00:00 | [Rust Engineer](<https://cryptojobslist.com/jobs/rust-engineer-remote-at-tempo>) | Tempo | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-03T09:49:02+00:00 | [Quantitative Developer Intern(Options Market Making)](<https://cryptojobslist.com/jobs/quantitative-developer-intern-options-at-amber-group>) | Amber Group | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-06T09:37:04+00:00 | [Quant Strategy & AI Agent Intern](<https://cryptojobslist.com/jobs/quant-strategy-ai-agent-intern-hong-kong-hong-kong-sar-at-amber-group>) | Amber Group | Remote | Internship / early-career software | Crypto Jobs List |
+| 2026-12-05T20:45:58+00:00 | [Quant Developer](<https://cryptojobslist.com/jobs/quant-developer-london-at-gsr>) | GSR | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-21T19:36:54+00:00 | [Product Owner](<https://cryptojobslist.com/jobs/product-owner-zurich-geneva-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-27T18:08:43+00:00 | [Off-Cycle Fall 2026 Cybersecurity Internship](<https://cryptojobslist.com/jobs/off-cycle-fall-2026-cybersecurity-remote-at-galaxy>) | Galaxy | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-27T21:31:01+00:00 | [Member of Technical Staff, Security Engineering](<https://cryptojobslist.com/jobs/member-of-technical-staff-security-united-states-at-anchorage-digital>) | Anchorage Digital | Remote | Rust-related | Crypto Jobs List |

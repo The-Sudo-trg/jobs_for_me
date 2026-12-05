@@ -2115,7 +2115,43 @@
       "match": "Rust-related",
       "description": "Tags: Web3 Jobs • Cryptocurrency Engineering Manager Jobs • Cryptocurrency Backend Jobs • Blockchain React Jobs • Blockchain Remote Jobs • Web3 Full Time Jobs • Cryptocurrency Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.The Growth Engineering team builds the experiences that connect people to our ecosystem for the first time and keeps them coming back. We design and ship the systems behind our marketing funnels, signup and KYC flows, and the key engagement features that help new users fund their accounts and explore our products. It’s a team with direct influence on company growth, global reach, and user engagement at scale. Our products serve millions of users globally.As an Engineering Manager, you’ll guide a cross-functional engineering team responsible for delivering measurable impact on growth metrics. You’ll work closely with Product and Design partners to plan, prioritize, and execute projects that accelerate user acquisition, activation, and retention. You’ll help engineers do their best work — setting clear direction, removing blockers, and maintaining strong alignment across stakeholders. The opportunity Lead, mentor, and support a cross-functional team of engineers delivering growth-critical systems and features. Collaborate daily with Product and Design to define scope, set priorities, and ensure seamless execution. Keep projects moving forward maintaining clear expectations, realistic estimates, and transparent communication with stakeholders. Provide technical guidance and context to help engineers make sound architectural and implementation decisions. Foster a culture of accountability, trust, and learning helping the team grow their impact and autonomy. Improve team processes, communication, and collaboration across time zones. Partner with other engineering leaders to ensure consistency and best practices across the broader Growth organization. What you bring Experience leading engineering teams and delivering high-quality results in a collaborative environment. Strong people leadership skills you invest in coaching, clarity, and empowerment. Solid technical foundation; you can engage in design discussions, code reviews, and help engineers make pragmatic decisions. Familiarity with one or more modern programming languages React and React Native on the front end with a Rust-based backend or Experience in (TypeScript, Go, Nodejs or s",
       "first_found": "2026-12-05T10:59:32+00:00"
+    },
+    "Himalayas:https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship": {
+      "key": "Himalayas:https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship",
+      "title": "Information Technology Development Program - Internship",
+      "company": "Lifelancer",
+      "url": "https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship?utm_source=api",
+      "location": "United States",
+      "published": "2026-12-05T18:55:00+00:00",
+      "source": "Himalayas",
+      "match": "Internship / early-career software",
+      "description": "",
+      "first_found": "2026-12-05T20:45:58+00:00"
+    },
+    "Jobicy:167581": {
+      "key": "Jobicy:167581",
+      "title": "Senior Rust Developer",
+      "company": "Workato",
+      "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+      "location": "Germany",
+      "published": "2026-12-05T17:10:06+00:00",
+      "source": "Jobicy",
+      "match": "Rust-related",
+      "description": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade…",
+      "first_found": "2026-12-05T20:45:58+00:00"
+    },
+    "Crypto Jobs List:https://cryptojobslist.com/jobs/quant-developer-london-at-gsr": {
+      "key": "Crypto Jobs List:https://cryptojobslist.com/jobs/quant-developer-london-at-gsr",
+      "title": "Quant Developer",
+      "company": "GSR",
+      "url": "https://cryptojobslist.com/jobs/quant-developer-london-at-gsr",
+      "location": "Remote",
+      "published": "",
+      "source": "Crypto Jobs List",
+      "match": "Rust-related",
+      "description": "Tags: Web3 Jobs • Blockchain Quant Jobs • Blockchain Rust Jobs • Cryptocurrency Full Time Jobs • Web3 Web3 Jobs GSR Markets GSR Markets brings together market making, high-touch OTC trading, and treasury solutions for clients across the crypto ecosystem, alongside our own proprietary trading activity. We provide liquidity across more than 60 exchanges globally, execute bespoke and complex trades with dedicated coverage, and support clients with treasury management, liquidity planning, and risk strategies as their businesses scale. Performance runs through everything the division does, measured in uptime, execution quality, and the strength of the relationships we build with clients and counterparties. It is where GSR's market expertise, and our own capital, translates most directly into results. Role Overview: Join a high-performance team at the intersection of trading and technology. You will work closely with traders and engineers to design, test, and implement strategies across market-making, prop, and OTC, and contribute to the low-latency systems (built in Rust) that put those strategies into production. Success in this role requires strong quant and market intuition, curiosity, and a proactive mindset. You'll be working on complex, performance-critical problems where quick learning, ownership, and continuous improvement are key to making an impact. Key Responsibilities: Research, build, and refine trading strategies across market-making, prop, and OTC. Analyze market microstructure and pricing to identify and evaluate trading opportunities. Work closely with traders, researchers, and engineers to implement strategies into live trading systems, contributing to development in Rust where needed. Build tools and infrastructure to support research, including analytics and optimisation workflows. Monitor live strategy performance and investigate issues in real time, contributing to the stability and reliability of live trading. Requirements: Rust experience is beneficial; if not, a demonstrable interest in mastering it is essential. Strong quantitative foundations, with the ability to reason rigorously about pricing, risk, and market structure. Genuine interest in trading systems, financial markets, or market microstructure, with familiarity in concepts such as limit order books, pricing, or real-time systems. Experience writing efficient, performance-conscious code in at least one language (e.g., Python, C++, Rust) — comfort picking up new languages is valued. Strong foundations in algorithms and data structures. Degree in Mathematics, Physics, Computer Science, or a related field — or equivalent practical experience. What We Offer: A collaborative and transparent company culture founded on Integrity, Innovation, and Performance. Benefits such as Healthcare, Dental, Vision, Retirement Planning, 30 days holiday, and free lunches when in the office (benefits vary depending on employment location). Regular Town Halls, team lunches, and drinks. A Co",
+      "first_found": "2026-12-05T20:45:58+00:00"
     }
   },
-  "last_checked": "2026-12-05T10:59:32+00:00"
+  "last_checked": "2026-12-05T20:45:58+00:00"
 }
