@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-05T20:45:58+00:00
+Last checked: 2026-12-06T10:40:14+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-06T10:40:14+00:00 | [Senior Rust Engineer](<https://jobicy.com/jobs/167675-senior-rust-engineer>) | Polygon Labs | APAC, EMEA, LATAM, Canada, USA | Rust-related | Jobicy |
 | 2026-12-05T20:45:58+00:00 | [Information Technology Development Program - Internship](<https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship?utm_source=api>) | Lifelancer | United States | Internship / early-career software | Himalayas |
 | 2026-12-05T20:45:58+00:00 | [Senior Rust Developer](<https://jobicy.com/jobs/167581-senior-rust-developer-2>) | Workato | Germany | Rust-related | Jobicy |
 | 2026-12-05T10:59:32+00:00 | [Backend Engineer, Source Code: Repository Services (Ruby)](<https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | GitLab | Remote | Rust-related | We Work Remotely |
