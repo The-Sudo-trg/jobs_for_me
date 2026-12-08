@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-08T02:25:32+00:00
+Last checked: 2026-12-08T13:32:20+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,11 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-08T13:32:20+00:00 | [Junior Intrapreneur / Business Developer (all genders) - 100% Home Office](<https://www.arbeitnow.com/jobs/companies/fino-digital-gmbh/junior-intrapreneur-business-developer-all-genders-100-home-office-kassel-215902>) | fino digital GmbH | Kassel | Internship / early-career software | Arbeitnow |
+| 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Poland)](<https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland>) | Welo Global | Poland | Internship / early-career software | Jobicy |
+| 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Latvia)](<https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia>) | Welo Global | Latvia | Internship / early-career software | Jobicy |
+| 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Estonia)](<https://jobicy.com/jobs/159621-entry-level-ai-data-rater-swedish-estonia>) | Welo Global | Estonia | Internship / early-career software | Jobicy |
+| 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Bulgaria)](<https://jobicy.com/jobs/159620-entry-level-ai-data-rater-swedish-bulgaria>) | Welo Global | Bulgaria | Internship / early-career software | Jobicy |
 | 2026-12-06T10:40:14+00:00 | [Senior Rust Engineer](<https://jobicy.com/jobs/167675-senior-rust-engineer>) | Polygon Labs | APAC, EMEA, LATAM, Canada, USA | Rust-related | Jobicy |
 | 2026-12-05T20:45:58+00:00 | [Information Technology Development Program - Internship](<https://himalayas.app/companies/lifelancer/jobs/information-technology-development-program-internship?utm_source=api>) | Lifelancer | United States | Internship / early-career software | Himalayas |
 | 2026-12-05T20:45:58+00:00 | [Senior Rust Developer](<https://jobicy.com/jobs/167581-senior-rust-developer-2>) | Workato | Germany | Rust-related | Jobicy |
@@ -111,6 +116,8 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-10-22T12:40:07+00:00 | [Senior React Full-stack Developer](<https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091133>) | Lemon.io | Europe, USA, Canada, APAC | Rust-related | Remotive |
 | 2026-10-22T12:40:07+00:00 | [Senior back-end Engineer](<https://remotive.com/remote-jobs/software-development/senior-back-end-engineer-2091132>) | Lemon.io | Europe, USA, UK, Canada, Australia, Ireland, Switzerland, Singapore, Mexico, Iceland, Norway | Rust-related | Remotive |
 | 2026-10-22T12:40:07+00:00 | [Senior Software Engineer, Card Authorization](<https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-card-authorization>) | Lithic | Remote | Rust-related | We Work Remotely |
+| 2026-12-08T13:32:20+00:00 | [Validator Engineer](<https://cryptojobslist.com/jobs/validator-engineer-remote-at-ritual>) | Ritual | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-08T13:32:20+00:00 | [TEE Specialist](<https://cryptojobslist.com/jobs/tee-specialist-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Staff Software Engineer, C++/Rust](<https://cryptojobslist.com/jobs/staff-software-engineer-c-rust-remote-at-stellar-development-foundation-1>) | stellar development foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-19T10:35:15+00:00 | [Staff Software Engineer, C++/Rust](<https://cryptojobslist.com/jobs/staff-software-engineer-c-rust-remote-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-04T13:42:55+00:00 | [Staff Software Engineer](<https://cryptojobslist.com/jobs/staff-software-engineer-remote-israel-at-coinbase>) | Coinbase | Remote | Rust-related | Crypto Jobs List |
