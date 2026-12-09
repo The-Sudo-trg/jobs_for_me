@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-08T13:32:20+00:00
+Last checked: 2026-12-09T15:13:48+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,10 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-09T15:13:48+00:00 | [Senior Backend Engineer - Databases - Analytics \| US \| Remote](<https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | Grafana Labs | Remote | Rust-related | We Work Remotely |
+| 2026-12-09T15:13:48+00:00 | [Associate Backend Engineer](<https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | GitLab | Remote | Rust-related | We Work Remotely |
+| 2026-12-09T15:13:48+00:00 | [Entry-Level AI Data Rater - Swedish (Romania)](<https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania>) | Welo Global | Romania | Internship / early-career software | Jobicy |
+| 2026-12-09T15:13:48+00:00 | [Senior Backend Engineer - Databases - Analytics \| Canada \| Remote](<https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | Grafana Labs | Remote | Rust-related | We Work Remotely |
 | 2026-12-08T13:32:20+00:00 | [Junior Intrapreneur / Business Developer (all genders) - 100% Home Office](<https://www.arbeitnow.com/jobs/companies/fino-digital-gmbh/junior-intrapreneur-business-developer-all-genders-100-home-office-kassel-215902>) | fino digital GmbH | Kassel | Internship / early-career software | Arbeitnow |
 | 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Poland)](<https://jobicy.com/jobs/159623-entry-level-ai-data-rater-swedish-poland>) | Welo Global | Poland | Internship / early-career software | Jobicy |
 | 2026-12-08T13:32:20+00:00 | [Entry-Level AI Data Rater - Swedish (Latvia)](<https://jobicy.com/jobs/159622-entry-level-ai-data-rater-swedish-latvia>) | Welo Global | Latvia | Internship / early-career software | Jobicy |
@@ -126,11 +130,13 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-07T09:01:28+00:00 | [Staff Security Architect](<https://cryptojobslist.com/jobs/staff-security-architect-united-states-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-24T00:09:46+00:00 | [Solutions Engineer](<https://cryptojobslist.com/jobs/solutions-engineer-new-york-usa-at-rain>) | Rain | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-12T20:14:45+00:00 | [Solutions Architect](<https://cryptojobslist.com/jobs/solutions-architect-zurich-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-09T15:13:48+00:00 | [Solana Program Engineer](<https://cryptojobslist.com/jobs/solana-program-engineer-remote-at-zama>) | Zama | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-10T19:53:55+00:00 | [Software Engineering INTERN](<https://cryptojobslist.com/jobs/software-engineering-intern-finland-satakunta-tampere-at-microsoft>) | Microsoft | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-12T20:14:45+00:00 | [Software Engineer, Enterprise Custody](<https://cryptojobslist.com/jobs/software-engineer-enterprise-custody-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-18T10:28:05+00:00 | [Software Engineer, Data Feeds](<https://cryptojobslist.com/jobs/software-engineer-data-feeds-brazil-brazil-argentina-colombia-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-16T09:59:37+00:00 | [Software Engineer, Blockchain & Distributed Systems](<https://cryptojobslist.com/jobs/software-engineer-blockchain-systems-lugano-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-10T10:12:23+00:00 | [Software Engineer II - React Native - Krak](<https://cryptojobslist.com/jobs/software-engineer-ii-react-native-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-09T15:13:48+00:00 | [Software Engineer I, CCIP](<https://cryptojobslist.com/jobs/software-engineer-i-ccip-charlotte-united-states-united-spain-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Software Engineer - Rust - Payward Services](<https://cryptojobslist.com/jobs/software-engineer-rust-payward-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-11T09:41:38+00:00 | [Software Engineer - Database - Bitnomial](<https://cryptojobslist.com/jobs/software-engineer-database-bitnomial-united-states-brazil-united-arab-peru-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-29T10:47:24+00:00 | [Software Development Intern - Waterloo University - Web3 Core](<https://cryptojobslist.com/jobs/software-development-intern-waterloo-canada-at-brave>) | Brave | Remote | Internship / early-career software | Crypto Jobs List |
