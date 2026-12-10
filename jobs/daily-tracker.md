@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-09T15:13:48+00:00
+Last checked: 2026-12-10T17:05:13+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-10T17:05:13+00:00 | [Junior Boomi Developer](<https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Solvative | Remote | Internship / early-career software | We Work Remotely |
 | 2026-12-09T15:13:48+00:00 | [Senior Backend Engineer - Databases - Analytics \| US \| Remote](<https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | Grafana Labs | Remote | Rust-related | We Work Remotely |
 | 2026-12-09T15:13:48+00:00 | [Associate Backend Engineer](<https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | GitLab | Remote | Rust-related | We Work Remotely |
 | 2026-12-09T15:13:48+00:00 | [Entry-Level AI Data Rater - Swedish (Romania)](<https://jobicy.com/jobs/159624-entry-level-ai-data-rater-swedish-romania>) | Welo Global | Romania | Internship / early-career software | Jobicy |
@@ -135,6 +136,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-12T20:14:45+00:00 | [Software Engineer, Enterprise Custody](<https://cryptojobslist.com/jobs/software-engineer-enterprise-custody-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-18T10:28:05+00:00 | [Software Engineer, Data Feeds](<https://cryptojobslist.com/jobs/software-engineer-data-feeds-brazil-brazil-argentina-colombia-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-16T09:59:37+00:00 | [Software Engineer, Blockchain & Distributed Systems](<https://cryptojobslist.com/jobs/software-engineer-blockchain-systems-lugano-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-10T17:05:13+00:00 | [Software Engineer Intern](<https://cryptojobslist.com/jobs/software-engineer-intern-ritual-remote>) | Ritual | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-10T10:12:23+00:00 | [Software Engineer II - React Native - Krak](<https://cryptojobslist.com/jobs/software-engineer-ii-react-native-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-09T15:13:48+00:00 | [Software Engineer I, CCIP](<https://cryptojobslist.com/jobs/software-engineer-i-ccip-charlotte-united-states-united-spain-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Software Engineer - Rust - Payward Services](<https://cryptojobslist.com/jobs/software-engineer-rust-payward-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
@@ -151,6 +153,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-13T09:49:58+00:00 | [Senior Software Engineer, Payments](<https://cryptojobslist.com/jobs/senior-software-engineer-payments-united-states-at-dakota>) | Dakota | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-30T12:00:04+00:00 | [Senior Software Engineer, Core](<https://cryptojobslist.com/jobs/senior-software-engineer-core-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-10T10:12:23+00:00 | [Senior Software Engineer, C++](<https://cryptojobslist.com/jobs/senior-software-engineer-c-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-10T17:05:13+00:00 | [Senior Software Engineer, C++](<https://cryptojobslist.com/jobs/senior-software-engineer-c-remote-at-stellar-development-foundation>) | Stellar Development Foundation | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [Senior Software Engineer - Rust - Backend - Pro](<https://cryptojobslist.com/jobs/senior-software-engineer-rust-pro-romania-brazil-peru-sweden-colombia-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-25T07:43:37+00:00 | [Senior Software Engineer - Full-stack - Growth Product](<https://cryptojobslist.com/jobs/senior-software-engineer-full-stack-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-17T10:56:26+00:00 | [Senior Smart Contract Engineer — Ihsan Gold Token](<https://cryptojobslist.com/jobs/founding-payments-engineer-backend-remote-at-ihsan-pay-1>) | Ihsan Pay | Remote | Rust-related | Crypto Jobs List |
@@ -199,6 +202,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-10-22T12:41:13+00:00 | [Backend Engineer (Blockchain Infrastructure)](<https://cryptojobslist.com/jobs/backend-engineer-blockchain-remote-at-saifuro>) | saifuro | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-02T11:04:28+00:00 | [Backend Engineer](<https://cryptojobslist.com/jobs/backend-engineer-rain-remote>) | Rain | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-29T18:35:22+00:00 | [Associate, Blockchain Security Engineer](<https://cryptojobslist.com/jobs/associate-blockchain-security-engineer-india-at-galaxy>) | Galaxy | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-10T17:05:13+00:00 | [Analytics Engineer Intern](<https://cryptojobslist.com/jobs/analytics-engineer-intern-hybrid-san-francisco-ca-at-coinbase>) | Coinbase | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-26T11:15:25+00:00 | [2027 Site Reliability Engineer Intern-Afton, Texas](<https://cryptojobslist.com/jobs/2027-site-reliability-engineer-texas-afton-texas-at-galaxy>) | Galaxy | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-17T10:56:26+00:00 | [2027 Environmental Health & Safety Engineer Intern-Afton Texas](<https://cryptojobslist.com/jobs/2027-environmental-health-safety-texas-afton-texas-at-galaxy>) | Galaxy | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [2027 Digital Infrastructure Intern - NYC](<https://cryptojobslist.com/jobs/2027-digital-infrastructure-intern-nyc-new-york-at-galaxy>) | Galaxy | Remote | Rust-related | Crypto Jobs List |
