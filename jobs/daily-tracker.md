@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-10T17:05:13+00:00
+Last checked: 2026-12-11T18:30:10+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-11T18:30:10+00:00 | [Senior Backend Product Software Engineer](<https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | Dropbox | Remote | Rust-related | We Work Remotely |
 | 2026-12-10T17:05:13+00:00 | [Junior Boomi Developer](<https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Solvative | Remote | Internship / early-career software | We Work Remotely |
 | 2026-12-09T15:13:48+00:00 | [Senior Backend Engineer - Databases - Analytics \| US \| Remote](<https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | Grafana Labs | Remote | Rust-related | We Work Remotely |
 | 2026-12-09T15:13:48+00:00 | [Associate Backend Engineer](<https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>) | GitLab | Remote | Rust-related | We Work Remotely |
