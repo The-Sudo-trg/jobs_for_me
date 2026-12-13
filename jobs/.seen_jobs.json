@@ -2379,7 +2379,43 @@
       "match": "Rust-related",
       "description": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and user-friendly features. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Autonomously deliver ongoing business impact across a team, product capability, or technical system. Collaborate effectively with cross-functional teams, including product managers, designers, and other engineers. Excellent problem-solving skills and the ability to make effective tradeoffs between technical requirements and business goals. Mentor junior engineers and contributing to the overall growth and success of the engineering team. Adapt to a dynamic and fast-paced work environment, with a focus on continuous learning and professional development. On-call work may be necessary occasionally to help address bugs, outages, or other operational issues, with the goal of maintaining a stable and high-quality experience for our customers. Requirements 9+ years of experience building applications professionally . B S degree or higher in Computer Science or a related technical field . (e.g., physics or mathematics), or equivalent technical experience. Delivered tangible results, from conceptualization to implementation, while making significant contributions to the success of the project. E xperience in developing web applications, demonstrating a deep understanding of the intricacies involved in building robust and scalable systems. Preferred Qualifications Contributions to o pen s ource p rojects or t echnical c ommunitie s Full-Stack Development Technologies: JavaScript, HTML/CSS, React, Python, MySQL, Go, Java, Rust Compensation Poland Pay Range 333 200 zł — 450 800 zł PLN To apply: https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "first_found": "2026-12-11T18:30:10+00:00"
+    },
+    "Jobicy:168796": {
+      "key": "Jobicy:168796",
+      "title": "Senior RUST Developer / Senior Software Engineer - Platform (Remote US)",
+      "company": "Legion Intelligence",
+      "url": "https://jobicy.com/jobs/168796-senior-rust-developer-senior-software-engineer-platform-remote-us",
+      "location": "USA",
+      "published": "2026-12-13T12:00:07+00:00",
+      "source": "Jobicy",
+      "match": "Rust-related",
+      "description": "About Legion Let’s be real, AI isn’t magic; Legion was built to move beyond AI hype—delivering secure, reliable systems that work alongside the people tackling the world’s most critical challenges. Born from a Department of Defense partnership and trusted by leaders across government and enterprise, Legion embeds intelligence inside complex systems, unlocking data, accelerating human…",
+      "first_found": "2026-12-13T16:23:07+00:00"
+    },
+    "Jobicy:168781": {
+      "key": "Jobicy:168781",
+      "title": "Principal Software Engineer / Rust Programmer - Platform (Remote US)",
+      "company": "Legion Intelligence",
+      "url": "https://jobicy.com/jobs/168781-principal-software-engineer-rust-programmer-platform-remote-us",
+      "location": "USA",
+      "published": "2026-12-13T11:58:21+00:00",
+      "source": "Jobicy",
+      "match": "Rust-related",
+      "description": "About Legion Let’s be real, AI isn’t magic; Legion was built to move beyond AI hype—delivering secure, reliable systems that work alongside the people tackling the world’s most critical challenges. Born from a Department of Defense partnership and trusted by leaders across government and enterprise, Legion embeds intelligence inside complex systems, unlocking data, accelerating human…",
+      "first_found": "2026-12-13T16:23:07+00:00"
+    },
+    "We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+      "key": "We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "published": "2026-12-12T18:32:08+00:00",
+      "source": "We Work Remotely",
+      "match": "Rust-related",
+      "description": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Intermediate Backend Engineer at GitLab, you'll take backend features and improvements from clarifying the problem through shipping them and following up in production. You'll own that work end to end on a platform that serves millions of users, delivering predictably and improving the quality, security, performance, and maintainability of shared backend code and services. We trust you to work with minimal guidance, to know when to seek help, and to communicate clearly in a remote, asynchronous environment. You'll grow your engineering judgment through code and design review, and you'll use artificial intelligence (AI) as a genuine part of your daily engineering work, learning when to trust it and when not to. What you'll do Design, implement, test, and ship backend features and improvements with minimal guidance, using Ruby on Rails, Go, or another modern backend language. Write maintainable, secure, observable, and performant code. Design and maintain application programming interfaces (APIs), background jobs, integrations, and services with clearly defined responsibilities. Design and maintain data models, implement database migrations, and review indexes and queries for performance. Add and improve automated tests, including unit, integration, contract, and end-to-end coverage where appropriate. Review code for correctness, maintainability, security, performance, and operational risk. Investigate build, test, deployment, and runtime failures within the features you own. Identify technical debt and propose practical improvements. Take part in on-call or",
+      "first_found": "2026-12-13T16:23:07+00:00"
     }
   },
-  "last_checked": "2026-12-12T17:08:24+00:00"
+  "last_checked": "2026-12-13T16:23:07+00:00"
 }
