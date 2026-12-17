@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-17T08:41:44+00:00
+Last checked: 2026-12-17T17:59:31+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -143,6 +143,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-18T10:28:05+00:00 | [Software Engineer, Data Feeds](<https://cryptojobslist.com/jobs/software-engineer-data-feeds-brazil-brazil-argentina-colombia-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-16T09:59:37+00:00 | [Software Engineer, Blockchain & Distributed Systems](<https://cryptojobslist.com/jobs/software-engineer-blockchain-systems-lugano-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-10T17:05:13+00:00 | [Software Engineer Intern](<https://cryptojobslist.com/jobs/software-engineer-intern-ritual-remote>) | Ritual | Remote | Internship / early-career software | Crypto Jobs List |
+| 2026-12-17T17:59:31+00:00 | [Software Engineer Intern](<https://cryptojobslist.com/jobs/software-engineer-intern-hybrid-san-francisco-ca-at-coinbase>) | Coinbase | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-11-10T10:12:23+00:00 | [Software Engineer II - React Native - Krak](<https://cryptojobslist.com/jobs/software-engineer-ii-react-native-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-09T15:13:48+00:00 | [Software Engineer I, CCIP](<https://cryptojobslist.com/jobs/software-engineer-i-ccip-charlotte-united-states-united-spain-at-chainlink-labs>) | Chainlink Labs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Software Engineer - Rust - Payward Services](<https://cryptojobslist.com/jobs/software-engineer-rust-payward-brazil-peru-sweden-colombia-romania-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
