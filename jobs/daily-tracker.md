@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-16T13:38:25+00:00
+Last checked: 2026-12-17T08:41:44+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -190,6 +190,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-02T09:46:08+00:00 | [Fullstack Engineer - Payward Services - Custody](<https://cryptojobslist.com/jobs/fullstack-engineer-payward-services-romania-brazil-peru-sweden-colombia-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-03T15:12:37+00:00 | [Full-Stack Software Engineer](<https://cryptojobslist.com/jobs/full-stack-software-engineer-menlo-park-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [Full Stack Engineer - Growth & Experimentation – Krak](<https://cryptojobslist.com/jobs/full-stack-engineer-growth-krak-brazil-uruguay-peru-colombia-mexico-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-17T08:41:44+00:00 | [Forward Deployed Engineer Intern (HR Technology)](<https://cryptojobslist.com/jobs/forward-deployed-engineer-intern-hr-hybrid-new-york-ny-at-coinbase>) | Coinbase | Remote | Internship / early-career software | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-geneva-zurich-at-blockstream>) | blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-02T11:04:28+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-new-york-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-05T10:59:32+00:00 | [Engineering Manager – Growth Product](<https://cryptojobslist.com/jobs/engineering-manager-growth-product-poland-brazil-uruguay-sweden-greece-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
