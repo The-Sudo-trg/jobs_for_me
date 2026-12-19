@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-18T17:47:12+00:00
+Last checked: 2026-12-19T08:17:35+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,9 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-19T08:17:35+00:00 | [Rust Engineer](<https://himalayas.app/companies/uptech-team/jobs/rust-engineer?utm_source=api>) | Uptech | Ukraine | Rust-related | Himalayas |
+| 2026-12-19T08:17:35+00:00 | [Junior Databricks Engineer](<https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer?utm_source=api>) | Edgewater Federal Solutions | United States | Internship / early-career software | Himalayas |
+| 2026-12-19T08:17:35+00:00 | [Junior Software/Data Engineer](<https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655>) | CoW DAO | Remote | Internship / early-career software | Arbeitnow |
 | 2026-12-18T08:35:54+00:00 | [Junior AI Developer - Remoto](<https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto?utm_source=api>) | knowmad mood | Spain | Internship / early-career software | Himalayas |
 | 2026-12-15T21:57:12+00:00 | [Senior System Software Engineer - Scientific Computing PaaS](<https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-scientific-computing-paas?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | NVIDIA | Remote | Rust-related | We Work Remotely |
 | 2026-12-14T17:48:53+00:00 | [Senior Software Engineer, Agentic Ads Experience](<https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Reddit | Remote | Rust-related | We Work Remotely |
@@ -196,6 +199,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-10-22T12:41:13+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-geneva-zurich-at-blockstream>) | blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-02T11:04:28+00:00 | [Forward Deployed Engineer](<https://cryptojobslist.com/jobs/forward-deployed-engineer-new-york-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-05T10:59:32+00:00 | [Engineering Manager – Growth Product](<https://cryptojobslist.com/jobs/engineering-manager-growth-product-poland-brazil-uruguay-sweden-greece-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-19T08:17:35+00:00 | [Engineering Manager - Frontend - Pro](<https://cryptojobslist.com/jobs/engineering-manager-frontend-pro-poland-brazil-sweden-colombia-south-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-02T21:51:04+00:00 | [Engineering Manager - Frontend - Consumer](<https://cryptojobslist.com/jobs/engineering-manager-frontend-poland-uruguay-sweden-latvia-cyprus-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-21T10:01:24+00:00 | [Distributed Systems Engineer](<https://cryptojobslist.com/jobs/distributed-systems-engineer-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-02T11:04:28+00:00 | [Developer Experience Engineer](<https://cryptojobslist.com/jobs/developer-experience-engineer-ritual-remote>) | Ritual | Remote | Rust-related | Crypto Jobs List |

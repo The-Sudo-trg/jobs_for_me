@@ -2475,7 +2475,55 @@
       "match": "Internship / early-career software",
       "description": "",
       "first_found": "2026-12-18T08:35:54+00:00"
+    },
+    "Himalayas:https://himalayas.app/companies/uptech-team/jobs/rust-engineer": {
+      "key": "Himalayas:https://himalayas.app/companies/uptech-team/jobs/rust-engineer",
+      "title": "Rust Engineer",
+      "company": "Uptech",
+      "url": "https://himalayas.app/companies/uptech-team/jobs/rust-engineer?utm_source=api",
+      "location": "Ukraine",
+      "published": "2026-12-19T07:30:53+00:00",
+      "source": "Himalayas",
+      "match": "Rust-related",
+      "description": "",
+      "first_found": "2026-12-19T08:17:35+00:00"
+    },
+    "Himalayas:https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer": {
+      "key": "Himalayas:https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer",
+      "title": "Junior Databricks Engineer",
+      "company": "Edgewater Federal Solutions",
+      "url": "https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer?utm_source=api",
+      "location": "United States",
+      "published": "2026-12-19T07:21:25+00:00",
+      "source": "Himalayas",
+      "match": "Internship / early-career software",
+      "description": "",
+      "first_found": "2026-12-19T08:17:35+00:00"
+    },
+    "Arbeitnow:remote-junior-software-data-engineer-288655": {
+      "key": "Arbeitnow:remote-junior-software-data-engineer-288655",
+      "title": "Junior Software/Data Engineer",
+      "company": "CoW DAO",
+      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "location": "Remote",
+      "published": "2026-12-18T21:40:12+00:00",
+      "source": "Arbeitnow",
+      "match": "Internship / early-career software",
+      "description": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over $200 Billion in lifetime trading volume and consistently ranks as a top-two DEX aggregator by market share. Through combinatorial batch auctions, a competitive network of \"solvers,\" and our unique Coincidence of Wants (CoW) protocol, we protect traders from MEV bots and secure the absolute best execution prices on the market. Learn more About the role Location: We are a fully remote team, and although we hire almost globally, there is a preference for this role to be based in Europe or remote +/- 5 hours CEST time Please note we’re not hiring from the US, Australia, or New Zealand Position: Full-time contractor CoW DAO builds and maintains infrastructure across multiple chains, serving retail, B2B, and institutional users. CoW Protocol facilitates trade settlement through fair combinatorial batch auctions, where independent solvers compete to give users the best execution. The Solver team ensures fair and transparent competition while designing and implementing the incentives that power the mechanism. We are hiring a generalist Software Engineer for our Solver team to build the critical infrastructure behind the scenes: the accounting systems that track protocol activity, the safeguards that catch rule violations, and the automations that lets our support engineers resolve issues without waiting on a developer. Because protocol correctness lives in the data, roughly half of your work will involve data engineering, with plenty of room to grow deeper into backend systems and Rust over time. This is an early-career, high-ownership role . If you are early in your career- or just starting out- and you are the person others go to when a problem is hard, we want to hear from you. What you will do: Build core accounting pipelines: Turn on-chain settlements, auction data, and prices into accurate, tested, and reproducible outputs. Automate solver support: Build internal tools, queries, and alerts (using code and AI workflows) that answer questions like \"why didn't this settle?\" in minutes instead of hours. Ensure data quality: Architect reliable data pipelines and automated validation checks the rest of the team can trust. Investigate edge cases: Dig into unusual settlements using on-chain data, get to the root cause, and clearly explain what happened. Ship in the open: Work through code reviews on public GitHub in a small, async team with a high bar for correctness. Tech you'll work with Python and SQL dbt, Dagster, ClickHouse, PostgreSQL, and Dune Analytics Grafana and Prometheus for monitoring and alerting Rust services and Kubernetes (you will read more than you write at first, with room to grow) Who you are High raw intelligence & fast learner: You have a strong foundation in CS, math, physics, or a similar q",
+      "first_found": "2026-12-19T08:17:35+00:00"
+    },
+    "Crypto Jobs List:https://cryptojobslist.com/jobs/engineering-manager-frontend-pro-poland-brazil-sweden-colombia-south-at-kraken": {
+      "key": "Crypto Jobs List:https://cryptojobslist.com/jobs/engineering-manager-frontend-pro-poland-brazil-sweden-colombia-south-at-kraken",
+      "title": "Engineering Manager - Frontend - Pro",
+      "company": "Kraken",
+      "url": "https://cryptojobslist.com/jobs/engineering-manager-frontend-pro-poland-brazil-sweden-colombia-south-at-kraken",
+      "location": "Remote",
+      "published": "",
+      "source": "Crypto Jobs List",
+      "match": "Rust-related",
+      "description": "Tags: Web3 Jobs • Cryptocurrency Engineering Manager Jobs • Cryptocurrency Frontend Jobs • Cryptocurrency Lead Level Jobs • Web3 Remote Jobs • Blockchain Full Time Jobs • Blockchain Web3 Jobs Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.Join our Pro team and start building the internet of money. Kraken Pro is responsible for everything to do with trading and markets, across spot, futures, and prop trading. The frontend team builds the web and mobile interfaces that put that power in our clients' hands. Within Pro, the Prop team builds our prop trading platform, where clients take on evaluations, trade funded accounts, and earn payouts. We code in TypeScript and React, work agile, and are spread across the globe. Lead and grow a distributed team of engineers building the next generation of our prop trading interface. You'll be responsible for the technical direction, product execution, and engineering excellence of the UI layer that powers Kraken's most advanced user experiences. The opportunity Lead and grow a distributed team of frontend engineers, setting the standard for high-quality code and engineering practices. Drive the design, architecture, and delivery of performant, modular, and accessible frontend systems, applying sound design patterns to build scalable, maintainable, and fault-tolerant applications. Partner closely with Product, Design, and Backend teams to shape and deliver on our product roadmap. Champion user experience through hands-on dogfooding, feedback loops, and usability improvements. Foster a culture of technical excellence, ownership, and collaboration within a globally distributed team. Mentor and develop junior and senior engineers, giving constructive feedback and helping them grow technically and professionally. Guide initiatives that modernize our frontend stack, improve reliability, and enhance performance at scale. Drive process improvements and lead by example across the software development lifecycle. What you bring 8+ years of software engineering experience, with a strong focus on frontend or web application development. 3+ years of experience leading and mentoring engineers (4–8 people) in a distributed environment. Deep understanding of JavaScript/TypeScript and the React ecosystem, including React Native for mobile. Experience with Next.js and WebSockets, and building real-time, data-heavy interfaces. Solid understandin",
+      "first_found": "2026-12-19T08:17:35+00:00"
     }
   },
-  "last_checked": "2026-12-18T17:47:12+00:00"
+  "last_checked": "2026-12-19T08:17:35+00:00"
 }
