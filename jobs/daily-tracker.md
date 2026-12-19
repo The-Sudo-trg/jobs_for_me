@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-19T08:17:35+00:00
+Last checked: 2026-12-19T17:13:32+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -192,6 +192,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-11-16T09:59:37+00:00 | [Junior Solutions Architect](<https://cryptojobslist.com/jobs/junior-solutions-architect-lugano-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-22T12:41:13+00:00 | [Information Security Engineer, Product](<https://cryptojobslist.com/jobs/information-security-engineer-product-remote-global-us-eu-at-aptos>) | aptos | Remote | Rust-related | Crypto Jobs List |
 | 2026-10-23T07:48:31+00:00 | [Graduate DeFi Algorithmic Trader](<https://cryptojobslist.com/jobs/graduate-defi-algorithmic-trader-singapore-at-wintermute>) | Wintermute | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-19T17:13:32+00:00 | [GBM - Public Dept-New York-Vice President-Software Engineering](<https://cryptojobslist.com/jobs/gbm-public-dept-new-york-vice-new-york-ny-united-states-at-goldman-sachs>) | Goldman Sachs | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-02T09:46:08+00:00 | [Fullstack Engineer - Payward Services - Custody](<https://cryptojobslist.com/jobs/fullstack-engineer-payward-services-romania-brazil-peru-sweden-colombia-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-03T15:12:37+00:00 | [Full-Stack Software Engineer](<https://cryptojobslist.com/jobs/full-stack-software-engineer-menlo-park-united-states-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T19:37:16+00:00 | [Full Stack Engineer - Growth & Experimentation – Krak](<https://cryptojobslist.com/jobs/full-stack-engineer-growth-krak-brazil-uruguay-peru-colombia-mexico-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
