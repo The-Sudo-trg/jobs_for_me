@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-20T08:32:59+00:00
+Last checked: 2026-12-20T17:27:08+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -11,6 +11,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-12-19T08:17:35+00:00 | [Rust Engineer](<https://himalayas.app/companies/uptech-team/jobs/rust-engineer?utm_source=api>) | Uptech | Ukraine | Rust-related | Himalayas |
 | 2026-12-19T08:17:35+00:00 | [Junior Databricks Engineer](<https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer?utm_source=api>) | Edgewater Federal Solutions | United States | Internship / early-career software | Himalayas |
 | 2026-12-19T08:17:35+00:00 | [Junior Software/Data Engineer](<https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655>) | CoW DAO | Remote | Internship / early-career software | Arbeitnow |
+| 2026-12-20T17:27:08+00:00 | [Senior React Full-stack Developer](<https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138>) | Lemon.io | USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | Rust-related | Remotive |
 | 2026-12-18T08:35:54+00:00 | [Junior AI Developer - Remoto](<https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto?utm_source=api>) | knowmad mood | Spain | Internship / early-career software | Himalayas |
 | 2026-12-15T21:57:12+00:00 | [Senior System Software Engineer - Scientific Computing PaaS](<https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-scientific-computing-paas?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | NVIDIA | Remote | Rust-related | We Work Remotely |
 | 2026-12-14T17:48:53+00:00 | [Senior Software Engineer, Agentic Ads Experience](<https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Reddit | Remote | Rust-related | We Work Remotely |
