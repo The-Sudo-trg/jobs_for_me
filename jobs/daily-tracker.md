@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-21T09:22:09+00:00
+Last checked: 2026-12-21T21:12:43+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -142,6 +142,7 @@ Listings are linked to their original source; remote and eligibility restriction
 | 2026-10-28T18:25:28+00:00 | [Staff Site Reliability Engineer - Dev Platform](<https://cryptojobslist.com/jobs/staff-site-reliability-engineer-dev-brazil-peru-colombia-argentina-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-06T09:37:04+00:00 | [Staff Security Architect](<https://cryptojobslist.com/jobs/staff-security-architect-london-united-kingdom-brazil-united-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-07T09:01:28+00:00 | [Staff Security Architect](<https://cryptojobslist.com/jobs/staff-security-architect-united-states-at-kraken>) | Kraken | Remote | Rust-related | Crypto Jobs List |
+| 2026-12-21T21:12:43+00:00 | [Staff DevOps Engineer, Cyber Intelligence (TLV)](<https://cryptojobslist.com/jobs/staff-devops-engineer-cyber-tlv-tel-aviv-israel-at-chainalysis>) | Chainalysis | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-24T00:09:46+00:00 | [Solutions Engineer](<https://cryptojobslist.com/jobs/solutions-engineer-new-york-usa-at-rain>) | Rain | Remote | Rust-related | Crypto Jobs List |
 | 2026-11-12T20:14:45+00:00 | [Solutions Architect](<https://cryptojobslist.com/jobs/solutions-architect-zurich-switzerland-at-blockstream>) | Blockstream | Remote | Rust-related | Crypto Jobs List |
 | 2026-12-09T15:13:48+00:00 | [Solana Program Engineer](<https://cryptojobslist.com/jobs/solana-program-engineer-remote-at-zama>) | Zama | Remote | Rust-related | Crypto Jobs List |
