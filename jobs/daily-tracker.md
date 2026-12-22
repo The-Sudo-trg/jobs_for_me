@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-22T09:19:51+00:00
+Last checked: 2026-12-22T19:32:06+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-22T19:32:06+00:00 | [Senior React Full-stack Developer](<https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Lemon.io | Remote | Rust-related | We Work Remotely |
 | 2026-12-21T09:22:09+00:00 | [AI Engineer Intern (India)](<https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api>) | HypeOn AI | India | Internship / early-career software | Himalayas |
 | 2026-12-21T09:22:09+00:00 | [Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote](<https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653>) | notara GmbH | Berlin | Internship / early-career software | Arbeitnow |
 | 2026-12-19T08:17:35+00:00 | [Rust Engineer](<https://himalayas.app/companies/uptech-team/jobs/rust-engineer?utm_source=api>) | Uptech | Ukraine | Rust-related | Himalayas |
