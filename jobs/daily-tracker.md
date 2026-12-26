@@ -1,6 +1,6 @@
 # Remote software internships and Rust jobs
 
-Last checked: 2026-12-26T08:53:10+00:00
+Last checked: 2026-12-26T17:47:10+00:00
 
 This tracker lists remote Rust-tagged roles and software internships / early-career roles.
 Sources: [Arbeitnow](https://www.arbeitnow.com/), [Remote OK](https://remoteok.com/), [Himalayas](https://himalayas.app/), [Remotive](https://remotive.com/), [Jobicy](https://jobicy.com/), [We Work Remotely](https://weworkremotely.com/), [Crypto Jobs List](https://cryptojobslist.com/).
@@ -8,6 +8,7 @@ Listings are linked to their original source; remote and eligibility restriction
 
 | First found (UTC) | Role | Company | Location | Match | Source |
 |---|---|---|---|---|---|
+| 2026-12-26T17:47:10+00:00 | [Software Engineer Intern](<https://jobicy.com/jobs/171777-software-engineer-intern>) | ShopBack | USA | Internship / early-career software | Jobicy |
 | 2026-12-25T09:18:15+00:00 | [Junior Software Developer--IMDS CDB/MSM](<https://himalayas.app/companies/dine-development-corporation/jobs/junior-software-developer-imds-cdb-msm?utm_source=api>) | Dine Development Corporation | United States | Internship / early-career software | Himalayas |
 | 2026-12-25T09:18:15+00:00 | [Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)](<https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>) | Travoom | Remote | Rust-related | We Work Remotely |
 | 2026-12-24T09:06:17+00:00 | [Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior](<https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299>) | Imnoo AG | Remote job | Internship / early-career software | Arbeitnow |
